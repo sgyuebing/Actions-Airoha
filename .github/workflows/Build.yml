@@ -42,7 +42,7 @@ on:
           - 'disable'
 
 env:
-  REPO_URL: https://github.com/pbs05/ponwrt
+  REPO_URL: https://github.com/sgyuebing/ponwrt
   REPO_BRANCH: master
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: ${{ github.event.inputs.Config }}
