@@ -42,3 +42,6 @@ fi
 # Replace Smartdns
 git clone --depth=1 -b PikuZheng https://github.com/Ljzkirito/smartdns-openwrt package/smartdns-custom
 remove_feed_duplicates package/smartdns-custom
+
+# 不编译 rust 主机包（固件无 Rust 程序时）
+./scripts/feeds uninstall rust 2>/dev/null || true
